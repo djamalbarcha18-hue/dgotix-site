@@ -5,6 +5,8 @@ A static, multilingual (8 languages, English by default) page with no build step
 
 - `index.html` — the page (styles and scripts inline; fonts in `fonts/`).
 - `smartbudget/` — `dgotix.com/smartbudget` sends visitors to https://smartbudget.dgotix.com/.
+- `pro/` — `dgotix.com/pro`, the short address for getting Pro (videos, posts, e-mail). Never
+  link it, or show its QR code, inside the Google Play app.
 - `CNAME` — the custom domain for GitHub Pages.
 
 ## Adding a product
