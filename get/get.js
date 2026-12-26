@@ -3,7 +3,7 @@
 // public there (PLAY_LIVE); everyone else gets the web app.
 (function () {
   'use strict';
-  var PLAY_LIVE = false;
+  var PLAY_LIVE = true;
   var PLAY = 'https://play.google.com/store/apps/details?id=com.dgotix.smartbudget';
   var root = document.documentElement, sel = document.getElementById('lang');
   var TITLE = { ar: 'حمّل SmartBudget', en: 'Get SmartBudget', fr: 'Obtenir SmartBudget', id: 'Dapatkan SmartBudget', es: 'Consigue SmartBudget', tr: 'SmartBudget’ı edin', ms: 'Dapatkan SmartBudget', ur: 'SmartBudget حاصل کریں' };
